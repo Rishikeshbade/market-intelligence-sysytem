@@ -1,0 +1,9 @@
+snscrape
+pandas
+numpy
+scikit-learn
+pyarrow
+matplotlib
+selenium
+webdriver-manager
+tqdm
